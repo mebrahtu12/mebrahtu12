@@ -2,7 +2,7 @@
 
 ### Full-Stack Software Developer | Backend Engineering | Application Development
 
-I am a software developer passionate about building secure, scalable, and user-friendly applications. I enjoy turning ideas into practical software solutions using modern technologies.
+I am a Software Engineer passionate about building secure, scalable, and user-friendly applications. I enjoy turning ideas into practical software solutions using modern technologies.
 
 I focus on backend development, full-stack application development, database design, and API development.
 
@@ -76,7 +76,7 @@ I am preparing short video demonstrations showcasing the functionality, features
 ## 📫 Connect With Me
 
 - GitHub: [@mebrahtu12](https://github.com/mebrahtu12)
-- LinkedIn: [linkedin.com/in/mebrahtu-seife-7423a6420]
+- LinkedIn: [https://www.linkedin.com/in/mebrahtu-seife-7423a6420/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BVcbEYi76R9q5erysNhd2WQ%3D%3D]
 - Email: [mebrahtuseife@gmail.com]
 
 ---
