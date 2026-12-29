@@ -76,8 +76,8 @@ I am preparing short video demonstrations showcasing the functionality, features
 ## 📫 Connect With Me
 
 - GitHub: [@mebrahtu12](https://github.com/mebrahtu12)
-- LinkedIn: [Add your LinkedIn profile URL]
-- Email: [Add your professional email]
+- LinkedIn: [linkedin.com/in/mebrahtu-seife-7423a6420]
+- Email: [mebrahtuseife@gmail.com]
 
 ---
 
